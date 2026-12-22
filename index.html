@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#10151b">
+  <title>Forza District</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud" class="hidden">
+    <div class="topbar"><span class="brand">FORZA <b>DISTRICT</b></span><span id="speed">0 KM/H</span><span id="score">DRIFT 0</span></div>
+    <div class="bottom-hint">свободная езда · офлайн</div>
+    <div class="touch left"><button id="left">◀</button><button id="right">▶</button></div>
+    <div class="touch right"><button id="brake">Тормоз</button><button id="gas">Газ</button><button id="handbrake">Ручник</button></div>
+    <button id="pause" class="pause">Ⅱ</button>
+  </div>
+  <section id="menu" class="screen">
+    <div class="menu-bg"></div>
+    <div class="menu-content">
+      <div class="logo">FORZA <strong>DISTRICT</strong><small>HORIZON-INSPIRED DRIVING</small></div>
+      <div class="menu-grid">
+        <button class="tile main-tile" id="drive"><span>01 / DRIVE</span><b>СВОБОДНАЯ ЕЗДА</b><small>исследуй город и трассы</small></button>
+        <button class="tile" id="garage"><span>02 / GARAGE</span><b>ГАРАЖ</b><small>выбор и цвет машины</small></button>
+        <button class="tile" id="settings"><span>03 / SETTINGS</span><b>НАСТРОЙКИ</b><small>графика и управление</small></button>
+        <button class="tile" id="music"><span>04 / MUSIC</span><b>СВОЯ МУЗЫКА</b><small>выбрать аудиофайл</small></button>
+      </div>
+      <div class="footer">OFFLINE BUILD · YOUR ROAD STARTS HERE</div>
+    </div>
+  </section>
+  <section id="panel" class="screen hidden">
+    <div class="panel-card">
+      <button id="back" class="back">← НАЗАД</button>
+      <h1 id="panel-title">ГАРАЖ</h1>
+      <div id="panel-body"></div>
+    </div>
+  </section>
+  <input id="audio-file" type="file" accept="audio/*" hidden>
+  <audio id="audio" loop></audio>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

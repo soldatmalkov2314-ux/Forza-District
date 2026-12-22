@@ -1,0 +1,6 @@
+{
+  "appId": "com.driftdistrict.game",
+  "appName": "Forza District",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
